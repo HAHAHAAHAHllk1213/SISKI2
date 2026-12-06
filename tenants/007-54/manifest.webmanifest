@@ -1,0 +1,26 @@
+{
+  "id": "/s/007-54/",
+  "name": "007/54",
+  "short_name": "007/54",
+  "description": "007/54, Новосибирск",
+  "start_url": "/s/007-54/",
+  "scope": "/s/007-54/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/007-54/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/007-54/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

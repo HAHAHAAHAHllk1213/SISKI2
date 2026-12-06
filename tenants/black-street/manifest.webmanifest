@@ -1,0 +1,26 @@
+{
+  "id": "/s/black-street/",
+  "name": "Black Street",
+  "short_name": "Black Street",
+  "description": "Black Street, Новосибирск",
+  "start_url": "/s/black-street/",
+  "scope": "/s/black-street/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/black-street/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/black-street/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "/s/centr-subaru/",
+  "name": "Centr Subaru",
+  "short_name": "Centr Subaru",
+  "description": "Centr Subaru, Новосибирск",
+  "start_url": "/s/centr-subaru/",
+  "scope": "/s/centr-subaru/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/centr-subaru/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/centr-subaru/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

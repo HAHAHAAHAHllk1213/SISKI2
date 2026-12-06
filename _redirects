@@ -1,0 +1,13 @@
+# Телефонные витрины используют hash-маршрут: корень не должен перенаправлять браузер до чтения #/номер.
+/ /index.html 200
+
+/s/:slug/sw.js /sw.js 200
+/s/:slug /index.html 200
+/s/:slug/ /index.html 200
+/s/:slug/* /index.html 200
+
+# Старые shell-URL → канонический /s/:slug/
+/shells/:slug /s/:slug/ 301
+/shells/:slug.html /s/:slug/ 301
+
+/* /index.html 200

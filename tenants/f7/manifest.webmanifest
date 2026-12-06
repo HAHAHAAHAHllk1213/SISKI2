@@ -1,0 +1,26 @@
+{
+  "id": "/s/f7/",
+  "name": "F7",
+  "short_name": "F7",
+  "description": "F7, Новосибирск",
+  "start_url": "/s/f7/",
+  "scope": "/s/f7/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/f7/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/f7/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

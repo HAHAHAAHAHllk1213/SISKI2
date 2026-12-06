@@ -1,0 +1,26 @@
+{
+  "id": "/s/4kolesa/",
+  "name": "4Колеса",
+  "short_name": "4Колеса",
+  "description": "4Колеса, Новосибирск",
+  "start_url": "/s/4kolesa/",
+  "scope": "/s/4kolesa/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/4kolesa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/4kolesa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

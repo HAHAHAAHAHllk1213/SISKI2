@@ -1,0 +1,26 @@
+{
+  "id": "/s/auto-prime-service/",
+  "name": "Auto Prime Service",
+  "short_name": "Auto Prime",
+  "description": "Auto Prime Service, Новосибирск",
+  "start_url": "/s/auto-prime-service/",
+  "scope": "/s/auto-prime-service/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/auto-prime-service/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/auto-prime-service/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

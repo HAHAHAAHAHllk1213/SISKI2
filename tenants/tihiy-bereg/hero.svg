@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img">
+  <rect width="800" height="450" fill="#0E141B"/>
+  <path d="M0 280 C120 240 200 320 320 290 C460 250 520 210 800 250 L800 450 L0 450 Z" fill="#16324A"/>
+  <path d="M0 330 C180 300 260 360 420 340 C560 320 640 300 800 330 L800 450 L0 450 Z" fill="#1E4E73"/>
+  <circle cx="640" cy="120" r="42" fill="#3D8BFF"/>
+  <rect x="70" y="300" width="220" height="70" rx="16" fill="#17202A"/>
+  <text x="86" y="342" fill="#F4F7FB" font-family="sans-serif" font-size="28">ТИХИЙ БЕРЕГ</text>
+</svg>

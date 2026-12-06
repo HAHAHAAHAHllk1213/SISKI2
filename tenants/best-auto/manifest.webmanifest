@@ -1,0 +1,26 @@
+{
+  "id": "/s/best-auto/",
+  "name": "Best auto",
+  "short_name": "Best auto",
+  "description": "Best auto, Новосибирск",
+  "start_url": "/s/best-auto/",
+  "scope": "/s/best-auto/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/best-auto/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/best-auto/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

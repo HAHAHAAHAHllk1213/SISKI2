@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#101820"/>
+  <path d="M40 300 H600" stroke="#3D8BFF" stroke-width="18"/>
+  <path d="M80 250 H520" stroke="#9BB0C7" stroke-width="8"/>
+  <circle cx="160" cy="340" r="36" fill="#17202A" stroke="#3D8BFF" stroke-width="8"/>
+  <circle cx="460" cy="340" r="36" fill="#17202A" stroke="#3D8BFF" stroke-width="8"/>
+  <text x="48" y="80" fill="#F4F7FB" font-family="sans-serif" font-size="36">Экспресс</text>
+</svg>

@@ -1,0 +1,9 @@
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+
+/local-api/*
+  Cache-Control: no-store
+
+/functions/*
+  Cache-Control: no-store

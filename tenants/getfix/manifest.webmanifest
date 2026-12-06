@@ -1,0 +1,26 @@
+{
+  "id": "/s/getfix/",
+  "name": "GetFix",
+  "short_name": "GetFix",
+  "description": "GetFix, Новосибирск",
+  "start_url": "/s/getfix/",
+  "scope": "/s/getfix/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/getfix/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/getfix/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

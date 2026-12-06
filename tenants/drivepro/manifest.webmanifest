@@ -1,0 +1,26 @@
+{
+  "id": "/s/drivepro/",
+  "name": "DrivePro",
+  "short_name": "DrivePro",
+  "description": "DrivePro, Новосибирск",
+  "start_url": "/s/drivepro/",
+  "scope": "/s/drivepro/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/drivepro/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/drivepro/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

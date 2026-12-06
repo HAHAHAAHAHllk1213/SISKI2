@@ -1,0 +1,1 @@
+async function e(e){if(e.size>5242880)throw Error(`Файл больше 5 МБ. Выберите другое фото.`);let t=await e.arrayBuffer(),n=new Uint8Array(t),r=``,i=32768;for(let e=0;e<n.length;e+=i)r+=String.fromCharCode(...n.subarray(e,e+i));return btoa(r)}export{e as fileToBase64};

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cordiant</title>
+    <meta name="description" content="Cordiant, Новосибирск" />
+    <meta name="theme-color" content="#0B0F17" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Cordiant" />
+    <link rel="manifest" href="/tenants/cordiant/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/tenants/cordiant/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="/tenants/cordiant/icon-192.png" />
+    <link rel="apple-touch-startup-image" href="/tenants/cordiant/startup.png" />
+    <meta name="phone-showcase" content="phone-showcase-v1" />
+    <script>
+      // Манифест должен быть доступен уже при разборе HTML (до загрузки приложения).
+      const phone = /^#\/(7\d{10})(?:\/|$)/.exec(location.hash)?.[1]
+      if (phone) {
+        const link = document.createElement('link')
+        link.rel = 'manifest'
+        link.href = `/showcase-${phone}.json`
+        document.head.append(link)
+        const icon = document.createElement('link')
+        icon.rel = 'apple-touch-icon'
+        icon.href = '/icons/icon-192.png'
+        document.head.append(icon)
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-DpaW5Ocg.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Dkj6XpuE.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

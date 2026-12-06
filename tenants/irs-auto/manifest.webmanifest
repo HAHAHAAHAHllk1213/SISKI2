@@ -1,0 +1,26 @@
+{
+  "id": "/s/irs-auto/",
+  "name": "Irs Auto",
+  "short_name": "Irs Auto",
+  "description": "Irs Auto, Новосибирск",
+  "start_url": "/s/irs-auto/",
+  "scope": "/s/irs-auto/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/irs-auto/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/irs-auto/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

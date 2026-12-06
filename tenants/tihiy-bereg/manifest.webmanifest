@@ -1,0 +1,26 @@
+{
+  "id": "/s/tihiy-bereg/",
+  "name": "2z Detailing",
+  "short_name": "2z Detailing",
+  "description": "2z Detailing, Новосибирск",
+  "start_url": "/s/tihiy-bereg/",
+  "scope": "/s/tihiy-bereg/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141018",
+  "theme_color": "#141018",
+  "icons": [
+    {
+      "src": "/tenants/tihiy-bereg/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/tihiy-bereg/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Онлайн-запись",
+  "short_name": "Запись",
+  "description": "Каталог студий с отдельной записью у каждой",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#08060d",
+  "theme_color": "#08060d",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

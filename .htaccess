@@ -1,0 +1,29 @@
+# Reg.ru / Apache (Host-0): те же правила, что public/_redirects для Cloudflare
+RewriteEngine On
+
+# PWA manifest must be JSON; do not pin the worker in the HTTP cache.
+AddType application/manifest+json .webmanifest
+<IfModule mod_headers.c>
+  <Files "sw.js">
+    Header set Cache-Control "no-cache"
+  </Files>
+</IfModule>
+
+# /shells/* → /s/:slug/
+RewriteRule ^shells/([a-z0-9-]+)/?$ /s/$1/ [R=301,L]
+RewriteRule ^shells/([a-z0-9-]+)\.html$ /s/$1/ [R=301,L]
+
+# Service worker scope
+RewriteRule ^s/([a-z0-9-]+)/sw\.js$ /sw.js [L]
+
+# Студии — оболочки из shells/*.html
+RewriteCond %{DOCUMENT_ROOT}/shells/%1.html -f
+RewriteRule ^s/([a-z0-9-]+)/?$ /shells/$1.html [L]
+
+RewriteCond %{DOCUMENT_ROOT}/shells/%1.html -f
+RewriteRule ^s/([a-z0-9-]+)/ /shells/$1.html [L]
+
+# Остальное — SPA
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]

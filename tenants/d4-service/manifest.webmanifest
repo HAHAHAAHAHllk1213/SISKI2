@@ -1,0 +1,26 @@
+{
+  "id": "/s/d4-service/",
+  "name": "D4 service",
+  "short_name": "D4 service",
+  "description": "D4 service, Новосибирск",
+  "start_url": "/s/d4-service/",
+  "scope": "/s/d4-service/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/d4-service/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/d4-service/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

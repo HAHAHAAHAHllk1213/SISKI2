@@ -1,0 +1,26 @@
+{
+  "id": "/s/4-takta/",
+  "name": "4 Такта",
+  "short_name": "4 Такта",
+  "description": "4 Такта, Новосибирск",
+  "start_url": "/s/4-takta/",
+  "scope": "/s/4-takta/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "icons": [
+    {
+      "src": "/tenants/4-takta/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tenants/4-takta/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
